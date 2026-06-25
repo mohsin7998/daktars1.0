@@ -1,0 +1,74 @@
+{
+  "doctors": [
+    {
+      "id": "D1",
+      "name": "Dr. Ahmed Khan",
+      "specialty": "Cardiologist",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D2",
+      "name": "Dr. Sarah Ali",
+      "specialty": "Dermatologist",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D3",
+      "name": "Dr. Usman Tariq",
+      "specialty": "Neurologist",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D4",
+      "name": "Dr. Fatima Noor",
+      "specialty": "Pediatrician",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D5",
+      "name": "Dr. Hassan Raza",
+      "specialty": "Orthopedic",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D6",
+      "name": "Dr. Ayesha Malik",
+      "specialty": "Gynecologist",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D7",
+      "name": "Dr. Imran Siddiqui",
+      "specialty": "ENT Specialist",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D8",
+      "name": "Dr. Bilal Qureshi",
+      "specialty": "General Physician",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D9",
+      "name": "Dr. Sana Zafar",
+      "specialty": "Psychiatrist",
+      "isActive": true,
+      "createdAt": 1718870000000
+    },
+    {
+      "id": "D10",
+      "name": "Dr. Omar Farooq",
+      "specialty": "Urologist",
+      "isActive": true,
+      "createdAt": 1718870000000
+    }
+  ]
+}
